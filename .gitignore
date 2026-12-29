@@ -1,0 +1,8 @@
+# The books, and the page pictures made from them
+/Library/
+/cache/
+
+# Reading places, and build leftovers
+/data/
+/server/bin/
+/server/obj/
